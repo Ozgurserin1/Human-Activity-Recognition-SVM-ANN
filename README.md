@@ -1,4 +1,4 @@
-![Human Activity Recognition Research Overview](har_research_banner.webp)
+![Human Activity Recognition Research Overview](har_research_banner.png)
 
 
 
