@@ -1,3 +1,7 @@
+![Human Activity Recognition Research Overview](har_research_banner.webp)
+
+
+
 # Smartphone-Based Human Activity Recognition: SVM vs ANN
 
 ## Project Overview
