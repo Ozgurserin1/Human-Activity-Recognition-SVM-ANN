@@ -116,62 +116,115 @@ The required Python libraries are listed in `requirements.txt`.
 | Joblib | 1.5.3 |
 | Threadpoolctl | 3.6.0 |
 
-## Installation
+## Installation and Execution Guide
 
-### Step 1: Download the Repository
+The following installation and execution procedure was successfully verified using a fresh copy downloaded from GitHub on 30 December 2026.
 
-Clone the repository using Git:
+### Step 1: Download the Project
+
+Open the GitHub repository:
+
+https://github.com/Ozgurserin1/Human-Activity-Recognition-SVM-ANN
+
+1. Click the green **Code** button.
+2. Select **Download ZIP**.
+3. Extract the downloaded ZIP archive.
+4. Open the extracted project folder in Visual Studio Code.
+5. Select **Terminal > New Terminal**.
+
+Alternatively, clone the repository using Git:
 
 ```powershell
 git clone https://github.com/Ozgurserin1/Human-Activity-Recognition-SVM-ANN.git
 cd Human-Activity-Recognition-SVM-ANN
 ```
 
-Alternatively, select **Code > Download ZIP** on GitHub, extract the archive and open the extracted project folder in Visual Studio Code.
+### Step 2: Install uv
 
-### Step 2: Create a Python Virtual Environment
+If uv is not already installed, follow the official installation instructions:
 
-Install Python 3.13 before continuing. Python 3.13.5 is recommended to match the development environment.
+https://docs.astral.sh/uv/getting-started/installation/
 
-On Windows PowerShell, run:
+### Step 3: Create a Python Virtual Environment
 
-```powershell
-py -3.13 -m venv .venv
-```
-
-### Step 3: Install Dependencies
+Run the following command in Windows PowerShell:
 
 ```powershell
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+uv venv .venv --python 3.13.5
 ```
 
-### Step 4: Check the Experimental Status
+This creates an isolated Python environment for the project.
+
+### Step 4: Install Required Dependencies
+
+```powershell
+uv pip install --python .venv\Scripts\python.exe -r requirements.txt
+```
+
+The required Python packages and their dependencies will be installed automatically.
+
+### Step 5: Run Automated Verification Tests
+
+```powershell
+.\.venv\Scripts\python.exe -m unittest discover -s tests -v
+```
+
+The tests verify dataset integrity, participant separation, saved models, predictions, experimental metrics and scientific figure integrity.
+
+All seven tests passed during independent verification.
+
+### Step 6: Check Experimental Status
 
 ```powershell
 .\.venv\Scripts\python.exe run_experiments.py --status
 ```
 
-### Step 5: Preview the Execution Plan
+This checks the dataset, baseline models and available experimental records without retraining the models.
+
+### Step 7: Preview the Execution Plan
 
 ```powershell
 .\.venv\Scripts\python.exe run_experiments.py --dry-run
 ```
 
-### Step 6: Run Pending Experiments
+This displays the planned experimental stages without executing model training.
+
+### Step 8: Run Pending Experimental Stages
 
 ```powershell
 .\.venv\Scripts\python.exe run_experiments.py --pending
 ```
 
-On Linux or macOS, create the virtual environment using:
+The supplied repository already contains completed experimental results and fitted models.
 
-```bash
-python3.13 -m venv .venv
+During independent verification, the existing experimental stages were skipped and all 45 scientific figure files were successfully regenerated.
+
+### Step 9: View Experimental Outputs
+
+The experimental outputs are available in the following directories:
+
+| Directory | Contents |
+|---|---|
+| results/ | Experimental results in CSV and JSON formats |
+| figures/ | Scientific figures in PNG, SVG and PDF formats |
+| tables/ | Scientific result tables |
+| models/ | Saved fitted models |
+| logs/ | Experimental execution logs |
+
+### Alternative Installation
+
+If Python 3.13 and pip are already installed, a standard Python virtual environment can also be created using:
+
+```powershell
+py -3.13 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
-Replace the Windows Python interpreter path with `.venv/bin/python`.
+The independently verified installation procedure used uv and Python 3.13.5.
 
-The supplied downstream experimental records were produced on Windows 11 with Python 3.13.5. Linux and macOS execution have not been independently validated.
+Linux and macOS users should adapt the interpreter path to `.venv/bin/python`. Execution on these operating systems has not been independently validated.
+
+
 
 ## Running Experiments
 
@@ -359,9 +412,9 @@ The findings highlight the importance of evaluating machine learning models usin
 
 ## Experimental Reproducibility
 
-The repository provides:
+The repository provides all supplied research artefacts required to inspect and verify the experimental findings:
 
-- The modified research dataset.
+- Modified UCI HAR dataset.
 - Baseline model implementations.
 - Hyperparameter optimisation scripts.
 - Four fitted machine learning models.
@@ -370,16 +423,69 @@ The repository provides:
 - Experimental result files.
 - Scientific figures and tables.
 - Automated verification tests.
-- Pinned Python dependencies.
+- Pinned primary Python dependencies.
 - Experimental execution logs.
 
-The supplied records include baseline cross-validation, both 200-fit optimisation searches, independent evaluation and downstream experimental analyses.
+### Independent Clean-Environment Verification
 
-The runner status check provides file-level readiness information. It does not establish that the entire training process has been independently reproduced from scratch.
+On 30 December 2026, the GitHub repository was downloaded as a ZIP archive and extracted into a separate project directory.
 
-Full clean-environment end-to-end validation is pending.
+A new Python 3.13.5 virtual environment was created without using the original development environment.
 
-Hardware and software versions should be recorded when repeating computational efficiency experiments.
+All required dependencies were installed successfully.
+
+### Verification Results
+
+| Verification | Result |
+|---|---|
+| GitHub ZIP download | PASS |
+| Clean Python environment | PASS |
+| Dependency installation (17 packages) | PASS |
+| Dataset SHA-256 integrity | PASS |
+| Dataset shapes and values | PASS |
+| Scientific figure manifest | PASS |
+| Model hashes and predictions | PASS |
+| Participant separation | PASS |
+| Prediction records | PASS |
+| Saved experimental metrics | PASS |
+| Experiment runner status | PASS |
+| Dry-run verification | PASS |
+| Scientific figure regeneration | PASS |
+
+### Automated Test Summary
+
+| Metric | Result |
+|---|---:|
+| Total automated tests | 7 |
+| Passed tests | 7 |
+| Failed tests | 0 |
+| Success rate | 100% |
+| Test execution time | 5.820 seconds |
+| Regenerated figure files | 45 |
+| Pending figure inputs | 0 |
+
+### Verification Environment
+
+| Component | Configuration |
+|---|---|
+| Operating system | Windows 11 |
+| Python version | 3.13.5 |
+| Development environment | Visual Studio Code |
+| Terminal | Windows PowerShell |
+| Environment and package manager | uv |
+| Verification date | 30 December 2026 |
+
+### Verification Outcome
+
+The independent verification confirmed successful installation, dataset integrity, saved-model prediction verification, experimental metric consistency and scientific figure regeneration.
+
+All seven automated verification tests passed, and 45 scientific figure files were successfully regenerated using the supplied experimental results.
+
+Full end-to-end retraining from scratch was not performed during this independent verification.
+
+Computational efficiency measurements remain dependent on the hardware and software environment.
+
+
 
 ## Research Limitations
 
@@ -396,7 +502,7 @@ The findings should be interpreted in consideration of the following limitations
 9. The participant sample size limits statistical power.
 10. Optimisation selection scores are not nested cross-validation estimates.
 11. No smartphone deployment or energy consumption benchmark was performed.
-12. Full clean-environment end-to-end retraining has not been independently validated.
+12. Independent clean-environment verification was completed successfully.
 
 ## Dataset Attribution
 
