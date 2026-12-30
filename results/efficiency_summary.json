@@ -1,0 +1,143 @@
+{
+  "dataset_sha256": "6b7d13c6fd0bf1f4eba644444bb772e6a48bb7a7f1595ff8c1d40d216ed1e4a7",
+  "sklearn": "1.8.0",
+  "python": "3.13.5 (main, Jul 23 2025, 00:30:06) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD",
+  "numpy": "2.3.5",
+  "threadpools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 16,
+      "prefix": "libscipy_openblas",
+      "filepath": "C:\\Users\\ozise\\Desktop\\HAR_SVM_ANN_Research_Project_v1.0\\.venv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-9e3e5a4229c1ca39f10dc82bba9e2b2b.dll",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 16,
+      "prefix": "vcomp",
+      "filepath": "C:\\Users\\ozise\\Desktop\\HAR_SVM_ANN_Research_Project_v1.0\\.venv\\Lib\\site-packages\\sklearn\\.libs\\vcomp140.dll",
+      "version": null
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 16,
+      "prefix": "libscipy_openblas",
+      "filepath": "C:\\Users\\ozise\\Desktop\\HAR_SVM_ANN_Research_Project_v1.0\\.venv\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-64eda39e79589aedb16f58e5547eb599.dll",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    }
+  ],
+  "threads_during_benchmark": 1,
+  "training_repetitions": 5,
+  "inference_repetitions": 30,
+  "warmups": 5,
+  "memory_method": "tracemalloc; Python-traced allocations, not total RSS",
+  "model_hashes": {
+    "svm_baseline": "78602a59718987bbc6bb2d2bd18c1af40e441159998fea4a28086786a77f44dd",
+    "svm_optimised": "8afab4dc6ed68c700964ae646354dfd023316a4451b3e661d7a8cd130f745f85",
+    "ann_baseline": "b1eeb4e049c422f4c1ce4f8ce73e5ae2a0ae59ddbdc707f34d876f3e26a448b5",
+    "ann_optimised": "92ae2c56182e55015a54cc22477e9a87b7bce05ffd106faa436372f26357f7bb"
+  },
+  "models": {
+    "ann_baseline": {
+      "training": {
+        "mean_seconds": 5.35816935999901,
+        "std_seconds": 0.2584762929387878,
+        "median_seconds": 5.347949299990432,
+        "n": 5,
+        "convergence_warnings": 0
+      },
+      "inference": {
+        "mean_seconds": 0.018118976666786087,
+        "std_seconds": 0.0001366280603264412,
+        "median_seconds": 0.0180778000067221,
+        "n": 30,
+        "convergence_warnings": 0,
+        "samples_per_second": 162647.1546487583,
+        "amortised_ms_per_sample": 0.006148278475326124
+      },
+      "model_bytes": 1840809,
+      "memory": {
+        "training_python_traced_peak_bytes": 37993969,
+        "inference_python_traced_peak_bytes": 15726970
+      }
+    },
+    "ann_optimised": {
+      "training": {
+        "mean_seconds": 5.429858779997448,
+        "std_seconds": 0.26462903133438137,
+        "median_seconds": 5.432333299992024,
+        "n": 5,
+        "convergence_warnings": 0
+      },
+      "inference": {
+        "mean_seconds": 0.022857426665723324,
+        "std_seconds": 0.0006771537780832333,
+        "median_seconds": 0.022757049999199808,
+        "n": 30,
+        "convergence_warnings": 0,
+        "samples_per_second": 128929.64912884441,
+        "amortised_ms_per_sample": 0.00775616785399502
+      },
+      "model_bytes": 2748985,
+      "memory": {
+        "training_python_traced_peak_bytes": 39457773,
+        "inference_python_traced_peak_bytes": 16905816
+      }
+    },
+    "svm_baseline": {
+      "training": {
+        "mean_seconds": 2.367880440002773,
+        "std_seconds": 0.027741495945849723,
+        "median_seconds": 2.351062500005355,
+        "n": 5,
+        "convergence_warnings": 0
+      },
+      "inference": {
+        "mean_seconds": 2.3439328133346864,
+        "std_seconds": 0.1148961977680498,
+        "median_seconds": 2.3244727999990573,
+        "n": 30,
+        "convergence_warnings": 0,
+        "samples_per_second": 1257.2885977082838,
+        "amortised_ms_per_sample": 0.7953623391023706
+      },
+      "model_bytes": 10686981,
+      "memory": {
+        "training_python_traced_peak_bytes": 66076403,
+        "inference_python_traced_peak_bytes": 13298310
+      }
+    },
+    "svm_optimised": {
+      "training": {
+        "mean_seconds": 1.0943466999946394,
+        "std_seconds": 0.03433155421567551,
+        "median_seconds": 1.0843978999910178,
+        "n": 5,
+        "convergence_warnings": 0
+      },
+      "inference": {
+        "mean_seconds": 1.0205769733326937,
+        "std_seconds": 0.10437012928826861,
+        "median_seconds": 1.0030205000002752,
+        "n": 30,
+        "convergence_warnings": 0,
+        "samples_per_second": 2887.5822960972487,
+        "amortised_ms_per_sample": 0.3463104761902591
+      },
+      "model_bytes": 4620005,
+      "memory": {
+        "training_python_traced_peak_bytes": 37709093,
+        "inference_python_traced_peak_bytes": 13298448
+      }
+    }
+  }
+}

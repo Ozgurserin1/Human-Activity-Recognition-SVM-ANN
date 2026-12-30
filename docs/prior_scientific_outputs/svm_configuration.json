@@ -1,0 +1,86 @@
+{
+  "experiment": "EXP01",
+  "dataset_sha256": "6b7d13c6fd0bf1f4eba644444bb772e6a48bb7a7f1595ff8c1d40d216ed1e4a7",
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "sklearn": "1.8.0",
+  "seed": 42,
+  "threads": 1,
+  "model_parameters": {
+    "C": 1.0,
+    "break_ties": false,
+    "cache_size": 200,
+    "class_weight": null,
+    "coef0": 0.0,
+    "decision_function_shape": "ovr",
+    "degree": 3,
+    "gamma": "scale",
+    "kernel": "rbf",
+    "max_iter": -1,
+    "probability": false,
+    "random_state": 42,
+    "shrinking": true,
+    "tol": 0.001,
+    "verbose": false
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "training_samples": 5932,
+      "validation_samples": 1420,
+      "validation_participants": [
+        14,
+        15,
+        19,
+        25
+      ]
+    },
+    {
+      "fold": 2,
+      "training_samples": 5932,
+      "validation_samples": 1420,
+      "validation_participants": [
+        6,
+        16,
+        21,
+        22
+      ]
+    },
+    {
+      "fold": 3,
+      "training_samples": 5935,
+      "validation_samples": 1417,
+      "validation_participants": [
+        3,
+        11,
+        17,
+        26
+      ]
+    },
+    {
+      "fold": 4,
+      "training_samples": 5942,
+      "validation_samples": 1410,
+      "validation_participants": [
+        1,
+        7,
+        23,
+        30
+      ]
+    },
+    {
+      "fold": 5,
+      "training_samples": 5667,
+      "validation_samples": 1685,
+      "validation_participants": [
+        5,
+        8,
+        27,
+        28,
+        29
+      ]
+    }
+  ],
+  "trained": false
+}

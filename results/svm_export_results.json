@@ -1,0 +1,49 @@
+{
+  "dataset_sha256": "6b7d13c6fd0bf1f4eba644444bb772e6a48bb7a7f1595ff8c1d40d216ed1e4a7",
+  "python": "3.13.5",
+  "sklearn": "1.8.0",
+  "joblib": "1.5.3",
+  "numpy": "2.3.5",
+  "training_samples": 7352,
+  "participants": 21,
+  "features": 561,
+  "classes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "training_seconds": 3.34247970000024,
+  "support_vectors": 2334,
+  "support_by_class": [
+    300,
+    349,
+    359,
+    571,
+    520,
+    235
+  ],
+  "model_bytes": 10686981,
+  "prediction_matches": 7352,
+  "model_sha256": "78602a59718987bbc6bb2d2bd18c1af40e441159998fea4a28086786a77f44dd",
+  "test_used": false,
+  "parameters": {
+    "C": 1.0,
+    "break_ties": false,
+    "cache_size": 200,
+    "class_weight": null,
+    "coef0": 0.0,
+    "decision_function_shape": "ovr",
+    "degree": 3,
+    "gamma": "scale",
+    "kernel": "rbf",
+    "max_iter": -1,
+    "probability": false,
+    "random_state": 42,
+    "shrinking": true,
+    "tol": 0.001,
+    "verbose": false
+  }
+}

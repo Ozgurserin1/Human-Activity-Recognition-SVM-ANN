@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.DS_Store
+checkpoints/*_smoke.json
+
+# Local environments and editor files
+venv/
+.env
+.env.*
+!.env.example
+.idea/
+.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+Thumbs.db
+Desktop.ini
+*.tmp

@@ -1,0 +1,70 @@
+{
+  "dataset_sha256": "6b7d13c6fd0bf1f4eba644444bb772e6a48bb7a7f1595ff8c1d40d216ed1e4a7",
+  "threads": 1,
+  "python": "3.13.5",
+  "sklearn": "1.8.0",
+  "serialization": "joblib compress=0, full pipeline",
+  "folds": [
+    {
+      "fold": 1,
+      "samples": 1420,
+      "original_training_seconds": 1.4183986240000195,
+      "original_inference_seconds": 0.8791056209997805,
+      "latency_ms": 0.6190884654928032,
+      "throughput": 1615.2780349476966,
+      "repeat_training_seconds": 1.4127938179999546,
+      "repeat_inference_seconds": 0.7963693140000032,
+      "support_vectors": 1958,
+      "model_bytes": 8967909
+    },
+    {
+      "fold": 2,
+      "samples": 1420,
+      "original_training_seconds": 1.3324871800000437,
+      "original_inference_seconds": 0.8340671690002637,
+      "latency_ms": 0.5873712457748336,
+      "throughput": 1702.5007730517098,
+      "repeat_training_seconds": 1.3770898850002595,
+      "repeat_inference_seconds": 0.8154985869996381,
+      "support_vectors": 1940,
+      "model_bytes": 8885621
+    },
+    {
+      "fold": 3,
+      "samples": 1417,
+      "original_training_seconds": 1.4895982130001357,
+      "original_inference_seconds": 0.9583405989997118,
+      "latency_ms": 0.6763165836271784,
+      "throughput": 1478.5974855693514,
+      "repeat_training_seconds": 1.4938952480001717,
+      "repeat_inference_seconds": 1.1137572600000567,
+      "support_vectors": 2098,
+      "model_bytes": 9607989
+    },
+    {
+      "fold": 4,
+      "samples": 1410,
+      "original_training_seconds": 1.405155212000409,
+      "original_inference_seconds": 0.8545453890001227,
+      "latency_ms": 0.6060605595745551,
+      "throughput": 1650.0001265582835,
+      "repeat_training_seconds": 1.5423383160000412,
+      "repeat_inference_seconds": 0.8992871680002281,
+      "support_vectors": 2057,
+      "model_bytes": 9420549
+    },
+    {
+      "fold": 5,
+      "samples": 1685,
+      "original_training_seconds": 1.3386956350000219,
+      "original_inference_seconds": 1.0087482149997413,
+      "latency_ms": 0.5986636290799652,
+      "throughput": 1670.3870945639612,
+      "repeat_training_seconds": 1.3542184360003375,
+      "repeat_inference_seconds": 0.9562567339999077,
+      "support_vectors": 1936,
+      "model_bytes": 8867333
+    }
+  ],
+  "confusion_matrices_match": true
+}

@@ -1,0 +1,80 @@
+{
+  "dataset_sha256": "6b7d13c6fd0bf1f4eba644444bb772e6a48bb7a7f1595ff8c1d40d216ed1e4a7",
+  "threads": 1,
+  "python": "3.13.5",
+  "sklearn": "1.8.0",
+  "serialization": "joblib compress=0, full pipeline",
+  "folds": [
+    {
+      "fold": 1,
+      "samples": 1420,
+      "original_training_seconds": 5.044990333999976,
+      "original_inference_seconds": 0.008247203999872,
+      "latency_ms": 0.005807890140754929,
+      "throughput": 172179.56534384732,
+      "repeat_training_seconds": 4.91969784999992,
+      "repeat_inference_seconds": 0.00800417499976902,
+      "trainable_parameters": 56806,
+      "model_bytes": 1840953,
+      "confusion_matrix_match": true,
+      "warnings": []
+    },
+    {
+      "fold": 2,
+      "samples": 1420,
+      "original_training_seconds": 4.723935618000269,
+      "original_inference_seconds": 0.00924546200030818,
+      "latency_ms": 0.0065108887326113946,
+      "throughput": 153588.86337455793,
+      "repeat_training_seconds": 4.792181767999864,
+      "repeat_inference_seconds": 0.009152889999768377,
+      "trainable_parameters": 56806,
+      "model_bytes": 1840921,
+      "confusion_matrix_match": true,
+      "warnings": []
+    },
+    {
+      "fold": 3,
+      "samples": 1417,
+      "original_training_seconds": 4.712599489999775,
+      "original_inference_seconds": 0.016809064999961265,
+      "latency_ms": 0.011862431192633215,
+      "throughput": 84299.75135459738,
+      "repeat_training_seconds": 4.829276968000158,
+      "repeat_inference_seconds": 0.009594648000074812,
+      "trainable_parameters": 56806,
+      "model_bytes": 1840905,
+      "confusion_matrix_match": true,
+      "warnings": []
+    },
+    {
+      "fold": 4,
+      "samples": 1410,
+      "original_training_seconds": 6.386154037999859,
+      "original_inference_seconds": 0.013417789999948582,
+      "latency_ms": 0.00951616312053091,
+      "throughput": 105084.36933395166,
+      "repeat_training_seconds": 5.263321879000159,
+      "repeat_inference_seconds": 0.010862951000035537,
+      "trainable_parameters": 56806,
+      "model_bytes": 1841081,
+      "confusion_matrix_match": true,
+      "warnings": []
+    },
+    {
+      "fold": 5,
+      "samples": 1685,
+      "original_training_seconds": 6.777465227999983,
+      "original_inference_seconds": 0.02990265600010389,
+      "latency_ms": 0.017746383382850974,
+      "throughput": 56349.50955507584,
+      "repeat_training_seconds": 4.736124762000145,
+      "repeat_inference_seconds": 0.011727937999694404,
+      "trainable_parameters": 56806,
+      "model_bytes": 1840985,
+      "confusion_matrix_match": true,
+      "warnings": []
+    }
+  ],
+  "confusion_matrices_match": true
+}

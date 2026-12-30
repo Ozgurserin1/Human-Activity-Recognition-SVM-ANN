@@ -1,0 +1,392 @@
+{
+  "experiment": "EXP01",
+  "dataset_sha256": "6b7d13c6fd0bf1f4eba644444bb772e6a48bb7a7f1595ff8c1d40d216ed1e4a7",
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "sklearn": "1.8.0",
+  "seed": 42,
+  "threads": 1,
+  "model_parameters": {
+    "C": 1.0,
+    "break_ties": false,
+    "cache_size": 200,
+    "class_weight": null,
+    "coef0": 0.0,
+    "decision_function_shape": "ovr",
+    "degree": 3,
+    "gamma": "scale",
+    "kernel": "rbf",
+    "max_iter": -1,
+    "probability": false,
+    "random_state": 42,
+    "shrinking": true,
+    "tol": 0.001,
+    "verbose": false
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "training_samples": 5932,
+      "validation_samples": 1420,
+      "validation_participants": [
+        14,
+        15,
+        19,
+        25
+      ],
+      "training_seconds": 1.4183986240000195,
+      "inference_seconds": 0.8791056209997805,
+      "accuracy": 0.8591549295774648,
+      "macro_precision": 0.8618751404708354,
+      "macro_recall": 0.8504568793172832,
+      "macro_f1": 0.847805264687416,
+      "confusion_matrix": [
+        [
+          155,
+          57,
+          27,
+          0,
+          0,
+          0
+        ],
+        [
+          7,
+          190,
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          48,
+          132,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          228,
+          14,
+          9
+        ],
+        [
+          0,
+          0,
+          0,
+          13,
+          247,
+          0
+        ],
+        [
+          0,
+          0,
+          10,
+          1,
+          0,
+          268
+        ]
+      ]
+    },
+    {
+      "fold": 2,
+      "training_samples": 5932,
+      "validation_samples": 1420,
+      "validation_participants": [
+        6,
+        16,
+        21,
+        22
+      ],
+      "training_seconds": 1.3324871800000437,
+      "inference_seconds": 0.8340671690002637,
+      "accuracy": 0.9056338028169014,
+      "macro_precision": 0.9114609854581587,
+      "macro_recall": 0.9080886533310243,
+      "macro_f1": 0.9071045035581097,
+      "confusion_matrix": [
+        [
+          196,
+          0,
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          10,
+          158,
+          23,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          175,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          218,
+          53,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          36,
+          251,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          288
+        ]
+      ]
+    },
+    {
+      "fold": 3,
+      "training_samples": 5935,
+      "validation_samples": 1417,
+      "validation_participants": [
+        3,
+        11,
+        17,
+        26
+      ],
+      "training_seconds": 1.4895982130001357,
+      "inference_seconds": 0.9583405989997118,
+      "accuracy": 0.9823570924488356,
+      "macro_precision": 0.982997869850372,
+      "macro_recall": 0.9822135714541794,
+      "macro_f1": 0.9824737517779935,
+      "confusion_matrix": [
+        [
+          237,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          215,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          186,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          233,
+          13,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          5,
+          255,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          266
+        ]
+      ]
+    },
+    {
+      "fold": 4,
+      "training_samples": 5942,
+      "validation_samples": 1410,
+      "validation_participants": [
+        1,
+        7,
+        23,
+        30
+      ],
+      "training_seconds": 1.405155212000409,
+      "inference_seconds": 0.8545453890001227,
+      "accuracy": 0.9432624113475178,
+      "macro_precision": 0.9453122284955762,
+      "macro_recall": 0.947034503096753,
+      "macro_f1": 0.9438037201894113,
+      "confusion_matrix": [
+        [
+          231,
+          0,
+          45,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          218,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          3,
+          207,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          210,
+          13,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          11,
+          222,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          242
+        ]
+      ]
+    },
+    {
+      "fold": 5,
+      "training_samples": 5667,
+      "validation_samples": 1685,
+      "validation_participants": [
+        5,
+        8,
+        27,
+        28,
+        29
+      ],
+      "training_seconds": 1.3386956350000219,
+      "inference_seconds": 1.0087482149997413,
+      "accuracy": 0.9252225519287833,
+      "macro_precision": 0.9288161223445571,
+      "macro_recall": 0.9298605209902036,
+      "macro_f1": 0.9281062855295593,
+      "confusion_matrix": [
+        [
+          246,
+          18,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          233,
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          217,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          266,
+          26,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          64,
+          270,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          327
+        ]
+      ]
+    }
+  ],
+  "trained": true,
+  "summary": {
+    "accuracy": {
+      "mean": 0.9231261576239007,
+      "std": 0.04078349597031176
+    },
+    "macro_precision": {
+      "mean": 0.9260924693238998,
+      "std": 0.03988229602871043
+    },
+    "macro_recall": {
+      "mean": 0.9235308256378886,
+      "std": 0.043850689550574806
+    },
+    "macro_f1": {
+      "mean": 0.9218587051484979,
+      "std": 0.044489096040159035
+    },
+    "training_seconds": {
+      "mean": 1.396866972800126,
+      "std": 0.05772356898858945
+    },
+    "inference_seconds": {
+      "mean": 0.906961398599924,
+      "std": 0.06608680555683531
+    }
+  }
+}
